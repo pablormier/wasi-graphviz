@@ -12,7 +12,7 @@ import urllib.request
 from pathlib import Path
 
 
-GRAPHVIZ_VERSION = "16.1.2"
+GRAPHVIZ_VERSION = "16.1.3"
 
 ROOT = Path(__file__).resolve().parents[1]
 BUILD_DIR = ROOT / "build"
